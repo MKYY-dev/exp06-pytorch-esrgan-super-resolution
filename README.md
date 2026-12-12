@@ -1,5 +1,15 @@
 # 实验六　ESRGAN 四倍图像超分辨率重建
 
+## 补充实验记录
+
+在 BSD100 全部 100 张图像上，双三次插值平均 PSNR 为 24.6564 dB，SSIM 为 0.65618。ESRGAN 分别为 24.0293 dB 和 0.64034。
+
+[查看补充实验的源码、结果与复现说明](supplement/)
+
+---
+
+# 初次实验
+
 ## 数据准备
 
 将高清 PNG 放入 data/Set5 和 data/Set14，预训练参数放在 pretrained/ESRGAN_x4_official.pth。
